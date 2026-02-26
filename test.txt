@@ -1,0 +1,9 @@
+During the penetration testing process,
+ several reconnaissance and vulnerability assessment techniques were applied to evaluate the security posture of the target system.
+The initial phase involved network scanning to identify open ports, active services, and potential entry points. 
+Web application testing was also performed to check for common security weaknesses such as improper input validation, authentication flaws, and misconfigured access controls. 
+Special attention was given to sensitive endpoints that could be exploited for unauthorized data access.
+
+After the discovery phase, potential vulnerabilities were analyzed to determine their impact and exploitability. 
+Basic exploitation attempts were conducted in a controlled environment to verify the existence of security issues without causing service disruption. 
+Finally, recommendations were provided to improve system security, including implementing stronger authentication mechanisms, proper logging, and regular security updates.
